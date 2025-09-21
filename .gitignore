@@ -1,0 +1,42 @@
+#python virtual enviourment
+venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django specific
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+*.mo
+
+# Django migrations
+*/migrations/*.py[cod]
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# IDE / editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Test / temp files
+*.tmp
+*.swp
+*.bak
+*.orig
+
+#envoirment variable
+.env.local
